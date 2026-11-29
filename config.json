@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.2.0",
+  "latestVersion": "1.2.2",
   "releaseDate": "2026-11-26",
   "maintenance": false,
-  "message": "Vexanime 1.2.0 is out!",
-  "features": [  "New Liquid Glass splash screen with sakura petals and launch sound",
-  "Signed in-app auto-updater with live download progress",
-  "Related Seasons section and Continue Watching episode badges on anime pages",
-  "Home 'View all' links now open Discover with matching filters and a redesigned sort menu",
-  "Speech-bubble sidebar tooltips, full-width episode grids, and cleaner card styling",
-  "Lower CPU/GPU usage, faster startup, and accurate App Usage session tracking"
+  "message": "Vexanime 1.2.2 is out!",
+  "features": [  "Hold-Tab Liquid-Glass Radial Navigation Wheel (hold Tab, scroll to select, release to open)",
+  "AniList live search autofill with Google-style Tab cycling and clean Recent Searches",
+  "Upcoming & Unreleased episode badges with airing countdowns on Details and Player pages",
+  "Related Seasons shelf, synced Continue Watching badges, and Home 'View all' Discover filters",
+  "New Liquid Glass splash screen, signed in-app auto-updater, and redesigned UI polish",
+  "Major CPU & GPU memory optimizations, 3-second request cooldown, and accurate App Usage tracking"
   ]
 }
