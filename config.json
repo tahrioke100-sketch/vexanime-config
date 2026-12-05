@@ -1,13 +1,14 @@
 {
-  "latestVersion": "1.2.2",
-  "releaseDate": "2026-11-26",
+  "latestVersion": "1.4.0",
+  "releaseDate": "2026-12-05",
   "maintenance": false,
-  "message": "Vexanime 1.2.2 is out!",
-  "features": [  "Hold-Tab Liquid-Glass Radial Navigation Wheel (hold Tab, scroll to select, release to open)",
-  "AniList live search autofill with Google-style Tab cycling and clean Recent Searches",
-  "Upcoming & Unreleased episode badges with airing countdowns on Details and Player pages",
-  "Related Seasons shelf, synced Continue Watching badges, and Home 'View all' Discover filters",
-  "New Liquid Glass splash screen, signed in-app auto-updater, and redesigned UI polish",
-  "Major CPU & GPU memory optimizations, 3-second request cooldown, and accurate App Usage tracking"
+  "message": "Vexanime 1.4.0 is out!",
+  "features": [  "Full Manga Space with dedicated Home, What's New, Discover, Search, Reader, Library, and Profile pages for Manga, Manhwa, and Manhua",
+    "AniList metadata & search paired with WeebCentral and MangaDex chapter sources (zero disk storage, in-memory image proxy)",
+    "Redesigned Anime & Manga Discover pages with a unified filter bar and Genre, Status, and Sort dropdowns",
+    "Adaptive Sidebar and Hold-Tab Radial Wheel that switch seamlessly between Anime Space and Manga Space (with improved light-mode contrast)",
+    "Expanded App Usage tracking for manga/manhwa/manhua reading sessions, chapters opened, and top genres",
+    "Manga Library & Continue Reading poster-card grids with local bookmarks and chapter resume tracking",
+    "Quiet startup update pill that shows status without auto-opening the What's New popup every launch"
   ]
 }
