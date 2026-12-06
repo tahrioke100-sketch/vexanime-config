@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.4.0",
-  "releaseDate": "2026-12-05",
+  "latestVersion": "1.4.2",
+  "releaseDate": "2026-12-06",
   "maintenance": false,
-  "message": "Vexanime 1.4.0 is out!",
+  "message": "Vexanime 1.4.2 is out!",
   "features": [  "Full Manga Space with dedicated Home, What's New, Discover, Search, Reader, Library, and Profile pages for Manga, Manhwa, and Manhua",
     "AniList metadata & search paired with WeebCentral and MangaDex chapter sources (zero disk storage, in-memory image proxy)",
     "Redesigned Anime & Manga Discover pages with a unified filter bar and Genre, Status, and Sort dropdowns",
@@ -10,5 +10,8 @@
     "Expanded App Usage tracking for manga/manhwa/manhua reading sessions, chapters opened, and top genres",
     "Manga Library & Continue Reading poster-card grids with local bookmarks and chapter resume tracking",
     "Quiet startup update pill that shows status without auto-opening the What's New popup every launch"
+    "Fix MangaLibraryPage remove button visibility on card hover" 
+    "Add sliding SegmentedTabs indicator and smooth grid transitions on Discover"
+    "Preserve Manga Space across shared profile routes and highlight TV icon in Anime Space"
   ]
 }
