@@ -1,9 +1,14 @@
 {
-  "latestVersion": "1.5.0",
+  "latestVersion": "1.6.0",
   "releaseDate": "2026-12-06",
   "maintenance": false,
-  "message": "Vexanime 1.5.0 is out!",
+  "message": "Vexanime 1.6.0 is out!",
   "features": [
-    "redesigned manga reader and some app features"
+    "Ultra-lightweight System Tray & Boot Autostart (<50 MB RAM in background)",
+    "Sleek tray startup banner & background update notifications",
+    "Anime Details Gallery with fullscreen viewer, filmstrip & Pictures/vexanime/multi-images downloads",
+    "Cast row on Anime Details with JP/EN voice actor switcher & Full Cast modal",
+    "Dedicated Character (/character/:id) & Studio (/studio/:id) pages with spoiler reveal",
+    "Redesigned sharp hero & ambient poster-color backdrop with expandable long titles"
   ]
 }
