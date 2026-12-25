@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.6.4",
+  "latestVersion": "1.6.5",
   "upToDate": false,
   "releaseDate": "2026-12-25",
-  "installerName": "Vexanime_1.6.4_x64-setup.exe",
+  "installerName": "Vexanime_1.6.5_x64-setup.exe",
   "features": [
     "Discord Rich Presence for both anime watching and manga/manhwa/manhua reading (with Hide Title toggle in Settings)",
     "Custom Mouse Cursor size slider (20px–64px) with HiDPI crispness and support for Custom Folder cursors",
