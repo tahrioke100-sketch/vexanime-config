@@ -1,12 +1,14 @@
 {
   "latestVersion": "1.6.4",
+  "upToDate": false,
   "releaseDate": "2026-12-25",
-  "maintenance": false,
-  "message": "Vexanime 1.6.4 is out!",
+  "downloadUrl": "https://github.com/tahrioke100-sketch/vexanime-releases/releases/download/1.6.4/Vexanime_1.6.4_x64-setup.exe",
+  "installerName": "Vexanime_1.6.4_x64-setup.exe",
   "features": [
     "Discord Rich Presence for both anime watching and manga/manhwa/manhua reading (with Hide Title toggle in Settings)",
     "Custom Mouse Cursor size slider (20px–64px) with HiDPI crispness and support for Custom Folder cursors",
     "Right-click poster menu on Home, Discover, Search, and Lists to add/remove from My List or Other Lists and share",
-    "Share anime & manga via rich Discord embed links that open directly in Vexanime (vexanime:// protocol)"
+    "Share anime & manga via rich Discord embed links that open directly in Vexanime (vexanime:// protocol)",
+    "Manga Reader now preserves your page progress when switching between Single Page and Vertical modes"
   ]
 }
