@@ -2,7 +2,6 @@
   "latestVersion": "1.6.4",
   "upToDate": false,
   "releaseDate": "2026-12-25",
-  "downloadUrl": "https://github.com/tahrioke100-sketch/vexanime-releases/releases/download/1.6.4/Vexanime_1.6.4_x64-setup.exe",
   "installerName": "Vexanime_1.6.4_x64-setup.exe",
   "features": [
     "Discord Rich Presence for both anime watching and manga/manhwa/manhua reading (with Hide Title toggle in Settings)",
